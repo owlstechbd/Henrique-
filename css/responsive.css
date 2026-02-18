@@ -1,0 +1,99 @@
+
+
+@media screen and (max-width: 1500px){
+       .hero{
+        height: auto;
+        
+       }
+       .hero-content{
+        height: auto;
+        padding-top: 80px;
+        padding-bottom: 100px;
+        margin-top: 30px;
+       }
+       .gobal-btn a{
+        font-size: 13px;
+       }
+}
+
+
+
+@media screen and (max-width: 900px){
+    .hero-img{
+        text-align: center;
+        margin-top: 40px;
+    }
+    .hero-text{
+        text-align: center;
+    }
+    .group-btn{
+        justify-content: center;
+    }
+    .section-padding{
+        margin-top: -1px;
+    }
+    .mar-l{
+        margin: 0;
+    }
+    .mar-r{
+        margin: 0;
+    }
+    .gitintouch .col-lg-4{
+        margin-bottom: 25px;
+    }
+    .footer-box{
+        margin: 10px 0;
+        text-align: center;
+        width: 100%;
+    }
+    .footer-box ul{
+        justify-content: center;
+    }
+    
+}
+@media screen and (max-width: 600px){
+    .for-dektop{
+        display: none;
+    }
+    .hero-text h1{
+        font-size: 40px;
+    }
+    .hero-text p{
+        font-size: 18px;
+    }
+    .group-btn button{
+        font-size: 14px;
+        padding: 10px 20px;
+    }
+    .section-padding{
+        padding: 50px 0;
+    }
+    .center-title h2{
+        font-size: 35px;
+    }
+    .bor{
+        width: 100px;
+    }
+    .professional-journey .section-title{
+        font-size: 35px;
+    }
+    .timeline-card{
+        padding: 15px!important;
+    }
+    .professional-journey{
+        padding-bottom: 50px;
+    }
+    .skill-box ul li{
+        font-size: 16px;
+    }
+    .critified-box ul li{
+        width: 100%;
+    }
+    .center-title p{
+        width: 100%;
+    }
+    .contact-box{
+        justify-content: start;
+    }
+}
+
