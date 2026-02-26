@@ -1,29 +1,33 @@
-;
-
-
 const buttons = document.querySelectorAll(".filter-btn");
-  const items = document.querySelectorAll(".project-item");
+const items = document.querySelectorAll(".project-item");
 
-  buttons.forEach(btn => {
-    btn.addEventListener("click", function () {
+// Show only Cloud projects by default
+items.forEach(item => {
+  if (item.getAttribute("data-category") !== "cloud") {
+    item.classList.add("hide");
+  }
+});
 
-      document.querySelector(".filter-btn.active").classList.remove("active");
-      this.classList.add("active");
+buttons.forEach(btn => {
+  btn.addEventListener("click", function () {
 
-      const filter = this.getAttribute("data-filter");
+    document.querySelector(".filter-btn.active").classList.remove("active");
+    this.classList.add("active");
 
-      items.forEach(item => {
-        const category = item.getAttribute("data-category");
+    const filter = this.getAttribute("data-filter");
 
-        if (filter === "all" || category === filter) {
-          item.classList.remove("hide");
-        } else {
-          item.classList.add("hide");
-        }
-      });
+    items.forEach(item => {
+      const category = item.getAttribute("data-category");
 
+      if (category === filter) {
+        item.classList.remove("hide");
+      } else {
+        item.classList.add("hide");
+      }
     });
+
   });
+});
 
 
   document.addEventListener("click", function (e) {
